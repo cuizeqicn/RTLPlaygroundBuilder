@@ -11,7 +11,7 @@ on:
           机型名 MACHINE（machine/machines.json 中的 machine 字段，如 RUIYING_RY_8GT_1SX）。
           多个机型用空格分隔，如 "RUIYING_RY_8GT_1SX AMPCOM_WAM902_SWTG018AS"；填 all 则编译全部机型。
         required: true
-        default: 'FG-4GT-2SX_V2.0'
+        default: 'RUIYING_RY_4GT_2SX'
       ip:
         description: 预置交换机 IP（可选，如 192.168.10.247）
         required: false
