@@ -48,7 +48,7 @@ jobs:
     runs-on: ubuntu-latest
 
     env:
-      MACHINE: ${{ inputs.machine || 'RUIYING_RY_8GT_1SX' }}
+      MACHINE: ${{ inputs.machine || 'RUIYING_RY_4GT_2SX' }}
       IP: ${{ inputs.ip }}
       GW: ${{ inputs.gateway }}
       NETMASK: ${{ inputs.netmask }}
